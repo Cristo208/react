@@ -18,6 +18,7 @@ const style = StyleSheet.create(
   {
     conteneur : {
       justifyContent : 'center',
+      alignContent:'center',
       flex:1,
     }
   }
