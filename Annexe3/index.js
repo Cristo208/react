@@ -1,8 +1,8 @@
 import { registerRootComponent } from 'expo';
 
-import Coeur from './Coeur';
+import ListePM from './Annexe5.js';
 
 // registerRootComponent calls AppRegistry.registerComponent('main', () => App);
 // It also ensures that whether you load the app in Expo Go or in a native build,
 // the environment is set up appropriately
-registerRootComponent(Coeur);
+registerRootComponent(ListePM);
