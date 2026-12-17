@@ -34,4 +34,8 @@ const style = StyleSheet.create({
   aimePas: {
     tintColor: 'gray', // gris sinon
   },
+  img:{
+    with:100,
+    length:100,
+  }
 });
