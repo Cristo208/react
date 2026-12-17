@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "L’Assomption à pied",
+    "slug": "tp-final-c54",
+    "scheme": "assomption",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Votre position sert à calculer la distance des attraits autour de vous."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
